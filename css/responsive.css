@@ -1,0 +1,294 @@
+@media (max-width:1200px){
+
+    .container{
+        width:95%;
+    }
+
+}
+
+@media (max-width:992px){
+
+    h1{
+        font-size:2.8rem;
+    }
+
+    h2{
+        font-size:2.2rem;
+    }
+
+    section{
+        padding:70px 0;
+    }
+
+    .hero-content,
+    .story-grid,
+    .about-grid,
+    .contact-grid,
+    .register-wrapper,
+    .reservation-wrapper{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+
+    .hero-text{
+        text-align:center;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .hero-image{
+        order:-1;
+    }
+
+    .about-image,
+    .story-image,
+    .register-image,
+    .reservation-image{
+        max-width:600px;
+        margin:auto;
+    }
+
+    .footer-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:30px;
+    }
+
+    img,
+    video,
+    iframe{
+        max-width:100%;
+        height:auto;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .navbar .container{
+        position:relative;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .nav-links{
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:var(--white);
+        display:none;
+        flex-direction:column;
+        align-items:center;
+        gap:20px;
+        padding:25px 0;
+        box-shadow:0 10px 20px rgba(0,0,0,.1);
+        z-index:999;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    h1{
+        font-size:2.3rem;
+    }
+
+    h2{
+        font-size:1.9rem;
+    }
+
+    h3{
+        font-size:1.4rem;
+    }
+
+    section{
+        padding:60px 0;
+    }
+
+    .hero{
+        min-height:auto;
+        padding:80px 0;
+    }
+
+    .hero-image img{
+        max-width:400px;
+    }
+
+    .footer-grid,
+    .gallery-grid,
+    .menu-grid,
+    .stats-grid,
+    .benefit-grid,
+    .features,
+    .info-grid{
+        grid-template-columns:1fr;
+    }
+
+    .filter-buttons,
+    .gallery-filter .container,
+    .hero-buttons{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .offer-card{
+        flex-direction:column;
+        text-align:center;
+        gap:25px;
+    }
+
+    .contact-info,
+    .contact-form,
+    .register-form,
+    .reservation-form{
+        padding:30px;
+    }
+
+    .menu-card img,
+    .gallery-item img{
+        height:260px;
+    }
+
+    .slide img{
+        height:350px;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+    }
+
+}
+
+@media (max-width:576px){
+
+    body{
+        font-size:15px;
+    }
+
+    .container{
+        width:92%;
+    }
+
+    section{
+        padding:50px 0;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    h2{
+        font-size:1.6rem;
+    }
+
+    .hero-text h1{
+        font-size:2rem;
+    }
+
+    .hero-text p{
+        font-size:.95rem;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .btn{
+        width:100%;
+    }
+
+    .menu-preview,
+    .gallery-grid,
+    .menu-grid{
+        grid-template-columns:1fr;
+    }
+
+    .menu-card img,
+    .gallery-item img{
+        height:220px;
+    }
+
+    .member img{
+        width:150px;
+        height:150px;
+    }
+
+    .statistics h2{
+        font-size:2.1rem;
+    }
+
+    .page-hero{
+        padding:90px 0 60px;
+    }
+
+    .page-hero p{
+        font-size:.95rem;
+    }
+
+    .contact-info,
+    .contact-form,
+    .register-form,
+    .reservation-form{
+        padding:25px;
+    }
+
+    .map-container iframe{
+        height:300px;
+    }
+
+    .slide img{
+        height:250px;
+    }
+
+}
+
+@media (max-width:400px){
+
+    .container{
+        width:94%;
+    }
+
+    h1{
+        font-size:1.7rem;
+    }
+
+    h2{
+        font-size:1.4rem;
+    }
+
+    .logo{
+        font-size:1.3rem;
+    }
+
+    .btn{
+        padding:12px 18px;
+        font-size:.9rem;
+    }
+
+    .contact-info,
+    .contact-form,
+    .register-form,
+    .reservation-form{
+        padding:20px;
+    }
+
+    .feature-card,
+    .benefit-card,
+    .info-card,
+    .card{
+        padding:20px;
+    }
+
+    .menu-card img,
+    .gallery-item img,
+    .slide img{
+        height:200px;
+    }
+
+}

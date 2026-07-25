@@ -1,0 +1,285 @@
+
+.page-hero{
+
+    text-align:center;
+
+}
+
+
+.reservation-section{
+
+    background:var(--background);
+
+}
+
+.reservation-wrapper{
+
+    background:var(--white);
+
+    border-radius:var(--radius);
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+}
+
+.reservation-image{
+
+    width:100%;
+
+    height:100%;
+
+    overflow:hidden;
+
+    background:#f5f0eb;
+
+}
+
+.reservation-image img{
+
+    display:block;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+.reservation-form{
+
+    padding:50px;
+
+}
+
+.reservation-form h2{
+
+    margin-bottom:12px;
+
+}
+
+.reservation-form p{
+
+    margin-bottom:30px;
+
+}
+
+.reservation-form form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.input-group label{
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:var(--primary-dark);
+
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #dddddd;
+
+    border-radius:var(--radius);
+
+    background:var(--white);
+
+    transition:var(--transition);
+
+}
+
+.input-group textarea{
+
+    resize:vertical;
+
+    min-height:140px;
+
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 8px rgba(111,78,55,.15);
+
+}
+
+
+.reservation-form .btn{
+
+    width:100%;
+
+    margin-top:10px;
+
+}
+
+.reservation-info{
+
+    background:var(--white);
+
+}
+
+.info-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.info-card{
+
+    text-align:center;
+
+    padding:35px;
+
+}
+
+.info-card h3{
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+.info-card p{
+
+    margin-bottom:8px;
+
+}
+
+.ui-datepicker{
+
+    font-family:var(--body-font);
+
+    border:none;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    padding:10px;
+
+}
+
+.ui-datepicker-header{
+
+    background:var(--primary);
+
+    color:var(--white);
+
+    border:none;
+
+}
+
+.ui-datepicker-title{
+
+    color:var(--white);
+
+    font-weight:600;
+
+}
+
+.ui-datepicker-calendar td a{
+
+    text-align:center;
+
+    border-radius:6px;
+
+}
+
+.ui-datepicker-calendar td a:hover{
+
+    background:var(--secondary);
+
+    color:var(--white);
+
+}
+
+.ui-state-active{
+
+    background:var(--primary) !important;
+
+    color:var(--white) !important;
+
+}
+
+input.error,
+select.error,
+textarea.error{
+
+    border:2px solid var(--danger);
+
+}
+
+input.success,
+select.success,
+textarea.success{
+
+    border:2px solid var(--success);
+
+}
+
+.error-message{
+
+    color:var(--danger);
+
+    font-size:.85rem;
+
+    margin-top:5px;
+
+}
+.reservation-wrapper{
+
+    animation:reservationFade .6s ease;
+
+}
+
+@keyframes reservationFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

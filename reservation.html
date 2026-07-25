@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quad Cup Café | Reservation</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/base/reset.css">
+    <link rel="stylesheet" href="css/base/variables.css">
+    <link rel="stylesheet" href="css/base/typography.css">
+    <link rel="stylesheet" href="css/base/global.css">
+
+    <link rel="stylesheet" href="css/layout/navbar.css">
+    <link rel="stylesheet" href="css/layout/footer.css">
+    <link rel="stylesheet" href="css/layout/grid.css">
+
+    <link rel="stylesheet" href="css/components/buttons.css">
+    <link rel="stylesheet" href="css/components/forms.css">
+
+    <link rel="stylesheet"
+    href="https://code.jquery.com/ui/1.13.3/themes/base/jquery-ui.css">
+
+    <link rel="stylesheet" href="css/pages/reservation.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="container">
+
+<a href="index.html" class="logo">
+☕ Quad Cup Café
+</a>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="register.html">Register</a></li>
+<li><a href="reservation.html" class="active">Reservation</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<div class="menu-toggle">
+☰
+</div>
+
+</div>
+
+</nav>
+
+</header>
+
+<section class="page-hero">
+
+<div class="container">
+
+<h1>Reserve Your Table</h1>
+
+<p>
+
+Book your table in advance and enjoy
+a comfortable dining experience.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="reservation-section">
+
+<div class="container">
+
+<div class="reservation-wrapper">
+
+<div class="reservation-image">
+
+<img src="https://i.pinimg.com/736x/ed/e1/7c/ede17c80a34e54b5a8039533fd130718.jpg"
+alt="Reservation">
+
+</div>
+
+<div class="reservation-form">
+
+<h2>Table Reservation</h2>
+
+<form id="reservationForm">
+
+<div class="input-group">
+
+<label for="name">Full Name</label>
+
+<input
+type="text"
+id="name"
+name="name"
+placeholder="Enter your full name"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label for="phone">
+
+Phone Number
+
+</label>
+
+<input
+type="tel"
+id="phone"
+name="phone"
+placeholder="+977 98XXXXXXXX"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label for="email">
+
+Email Address
+
+</label>
+
+<input
+type="email"
+id="email"
+name="email"
+placeholder="example@email.com">
+
+</div>
+
+<div class="input-group">
+
+<label for="date">
+
+Reservation Date
+
+</label>
+
+<input
+type="text"
+id="date"
+name="date"
+placeholder="Select Date"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label for="time">
+
+Reservation Time
+
+</label>
+
+<input
+type="time"
+id="time"
+name="time"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label for="guests">
+
+Number of Guests
+
+</label>
+
+<select
+id="guests"
+name="guests"
+required>
+
+<option value="">Select Guests</option>
+
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+<option>6</option>
+<option>7</option>
+<option>8+</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label for="occasion">
+
+Special Occasion
+
+</label>
+
+<select
+id="occasion"
+name="occasion">
+
+<option value="">Select Occasion</option>
+
+<option>Birthday</option>
+
+<option>Anniversary</option>
+
+<option>Meeting</option>
+
+<option>Family Dinner</option>
+
+<option>Other</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label for="message">
+
+Special Request
+
+</label>
+
+<textarea
+id="message"
+name="message"
+rows="5"
+placeholder="Any additional request..."></textarea>
+
+</div>
+
+<button
+type="submit"
+class="btn primary-btn">
+
+Reserve Table
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="reservation-info">
+
+<div class="container">
+
+<div class="info-grid">
+
+<div class="info-card">
+
+<h3>🕒 Opening Hours</h3>
+
+<p>Sunday - Friday</p>
+
+<p>8:00 AM - 9:00 PM</p>
+
+</div>
+
+<div class="info-card">
+
+<h3>📞 Contact</h3>
+
+<p>+977 9800000000</p>
+
+<p>info@quadcupcafe.com</p>
+
+</div>
+
+<div class="info-card">
+
+<h3>📍 Location</h3>
+
+<p>
+
+Old Baneshwor,
+Kathmandu, Nepal
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container footer-grid">
+
+<div>
+
+<h3>Quad Cup Café</h3>
+
+<p>
+
+Fresh Coffee.
+Fresh Food.
+Great Memories.
+
+</p>
+
+</div>
+
+<div>
+
+<h4>Quick Links</h4>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h4>Contact</h4>
+
+<p>Old Baneshwor, Kathmandu</p>
+
+<p>+977 9703244002</p>
+
+<p>info@quadcupcafe.com</p>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+<p>
+
+© 2026 Quad Cup Café. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="https://code.jquery.com/ui/1.13.3/jquery-ui.min.js"></script>
+
+<script src="js/reservation.js"></script>
+
+<script src="js/main.js"></script>
+
+</body>
+
+</html>

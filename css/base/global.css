@@ -1,0 +1,60 @@
+
+body{
+
+    overflow-x:hidden;
+
+}
+
+.container{
+
+    width:90%;
+
+    max-width:var(--container-width);
+
+    margin:auto;
+
+}
+
+section{
+
+    padding:90px 0;
+
+}
+
+.page-hero{
+
+    padding:120px 0 80px;
+
+    text-align:center;
+
+    background:linear-gradient(
+        rgba(111,78,55,.85),
+        rgba(75,46,31,.85)
+    ),
+    url("../../images/backgrounds/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    color:white;
+
+}
+
+.page-hero h1{
+
+    color:white;
+
+    margin-bottom:20px;
+
+}
+
+.page-hero p{
+
+    color:#f5f5f5;
+
+    max-width:650px;
+
+    margin:auto;
+
+}

@@ -1,0 +1,260 @@
+
+
+.page-hero{
+
+    text-align:center;
+
+}
+
+.register-section{
+
+    background:var(--background);
+
+}
+
+.register-wrapper{
+
+    background:var(--white);
+
+    border-radius:var(--radius);
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+}
+
+.register-image{
+
+    width:100%;
+
+    height:100%;
+
+    overflow:hidden;
+
+    background:#f4ede7;
+
+}
+
+.register-image img{
+
+    width:100%;
+
+    height:100%;
+
+    display:block;
+
+    object-fit:cover;
+
+}
+
+.register-form{
+
+    padding:50px;
+
+}
+
+.register-form h2{
+
+    margin-bottom:10px;
+
+}
+
+.register-form p{
+
+    margin-bottom:30px;
+
+}
+
+.input-group{
+
+    margin-bottom:20px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:var(--primary-dark);
+
+}
+
+.input-group input,
+.input-group select{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #dddddd;
+
+    border-radius:var(--radius);
+
+    transition:var(--transition);
+
+}
+
+.input-group input:focus,
+.input-group select:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 8px rgba(111,78,55,.15);
+
+}
+
+.checkbox-group{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin:15px 0 25px;
+
+}
+
+.checkbox-group input{
+
+    width:18px;
+
+    height:18px;
+
+    accent-color:var(--primary);
+
+}
+
+.checkbox-group label{
+
+    margin:0;
+
+    color:var(--text);
+
+}
+.register-form .btn{
+
+    width:100%;
+
+    margin-top:10px;
+
+}
+
+.login-text{
+
+    margin-top:25px;
+
+    text-align:center;
+
+}
+
+.login-text a{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+.login-text a:hover{
+
+    color:var(--primary-dark);
+
+}
+
+.member-benefits{
+
+    background:var(--white);
+
+}
+
+.member-benefits h2{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.benefit-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+}
+
+.benefit-card{
+
+    text-align:center;
+
+    padding:35px;
+
+}
+
+.benefit-card h3{
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+input.error,
+select.error{
+
+    border:2px solid var(--danger);
+
+}
+
+input.success,
+select.success{
+
+    border:2px solid var(--success);
+
+}
+
+.error-message{
+
+    color:var(--danger);
+
+    font-size:.85rem;
+
+    margin-top:6px;
+
+}
+
+.register-wrapper{
+
+    animation:fadeRegister .6s ease;
+
+}
+
+@keyframes fadeRegister{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

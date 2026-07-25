@@ -1,0 +1,295 @@
+
+.page-hero{
+
+    text-align:center;
+
+}
+
+
+.contact-section{
+
+    background:var(--background);
+
+}
+
+.contact-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    align-items:start;
+
+}
+
+
+.contact-info{
+
+    background:var(--white);
+
+    padding:40px;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+}
+
+.contact-info h2{
+
+    margin-bottom:15px;
+
+}
+
+.contact-info>p{
+
+    margin-bottom:30px;
+
+}
+
+.info-box{
+
+    margin-bottom:25px;
+
+    padding-bottom:20px;
+
+    border-bottom:1px solid #eeeeee;
+
+}
+
+.info-box:last-of-type{
+
+    border-bottom:none;
+
+}
+
+.info-box h3{
+
+    color:var(--primary);
+
+    margin-bottom:10px;
+
+}
+
+.info-box p{
+
+    margin-bottom:6px;
+
+}
+
+.social-links{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    margin-top:30px;
+
+}
+
+.social-links a{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:12px 20px;
+
+    border-radius:50px;
+
+    background:var(--primary);
+
+    color:var(--white);
+
+    transition:var(--transition);
+
+}
+
+.social-links a:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-3px);
+
+}
+
+.contact-form{
+
+    background:var(--white);
+
+    padding:40px;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+}
+
+.contact-form h2{
+
+    margin-bottom:25px;
+
+}
+
+.contact-form form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.input-group label{
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:var(--primary-dark);
+
+}
+
+.input-group input,
+.input-group textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #dddddd;
+
+    border-radius:var(--radius);
+
+    transition:var(--transition);
+
+}
+
+.input-group textarea{
+
+    min-height:170px;
+
+    resize:vertical;
+
+}
+
+.input-group input:focus,
+.input-group textarea:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 8px rgba(111,78,55,.15);
+
+}
+
+.contact-form .btn{
+
+    width:100%;
+
+}
+
+.map-section{
+
+    background:var(--white);
+
+    text-align:center;
+
+}
+
+.map-section h2{
+
+    margin-bottom:15px;
+
+}
+
+.map-section p{
+
+    margin-bottom:35px;
+
+}
+
+.map-container{
+
+    overflow:hidden;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+}
+
+.map-container iframe{
+
+    display:block;
+
+    width:100%;
+
+    border:0;
+
+}
+
+input.error,
+textarea.error{
+
+    border:2px solid var(--danger);
+
+}
+
+input.success,
+textarea.success{
+
+    border:2px solid var(--success);
+
+}
+
+.error-message{
+
+    margin-top:5px;
+
+    font-size:.85rem;
+
+    color:var(--danger);
+
+}
+
+.contact-info,
+.contact-form{
+
+    animation:contactFade .6s ease;
+
+}
+
+@keyframes contactFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

@@ -1,0 +1,36 @@
+
+
+:root{
+
+
+    --primary:#6F4E37;
+    --primary-dark:#4B2E1F;
+    --secondary:#D4A373;
+
+    --background:#F8F5F2;
+    --white:#FFFFFF;
+
+    --text:#2F2F2F;
+    --text-light:#6C757D;
+
+    --success:#4CAF50;
+    --danger:#E53935;
+
+    /* Fonts */
+
+    --heading-font:'Playfair Display',serif;
+    --body-font:'Poppins',sans-serif;
+
+    /* Sizes */
+
+    --container-width:1200px;
+
+    --radius:12px;
+
+    --transition:.3s ease;
+
+    /* Shadow */
+
+    --shadow:0 10px 25px rgba(0,0,0,.08);
+
+}

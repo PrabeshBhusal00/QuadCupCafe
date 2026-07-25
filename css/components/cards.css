@@ -1,0 +1,110 @@
+
+.card,
+.feature-card,
+.member,
+.benefit-card,
+.info-card,
+.offer-card{
+
+    background:var(--white);
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    padding:30px;
+
+    transition:var(--transition);
+
+}
+
+.card:hover,
+.feature-card:hover,
+.member:hover,
+.benefit-card:hover,
+.info-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card img,
+.member img{
+
+    width:100%;
+
+    border-radius:var(--radius);
+
+    margin-bottom:20px;
+
+}
+
+.feature-card{
+
+    text-align:center;
+
+}
+
+.feature-card img{
+
+    width:80px;
+
+    margin:0 auto 20px;
+
+}
+
+.member{
+
+    text-align:center;
+
+}
+
+.member img{
+
+    width:180px;
+
+    height:180px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    margin:0 auto 20px;
+
+}
+
+.card span{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    font-size:1.1rem;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+}
+
+.statistics div{
+
+    background:var(--white);
+
+    padding:40px;
+
+    border-radius:var(--radius);
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+}
+
+.statistics h2{
+
+    color:var(--primary);
+
+    font-size:2.8rem;
+
+}

@@ -1,0 +1,162 @@
+[
+    {
+        "id": 1,
+        "name": "Espresso",
+        "category": "coffee",
+        "price": 180,
+        "description": "Rich and aromatic espresso shot.",
+        "image": "https://i.pinimg.com/736x/0e/c1/0c/0ec10cee8bae54d2657722b7ad0ae948.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Cappuccino",
+        "category": "coffee",
+        "price": 250,
+        "description": "Espresso with steamed milk and foam.",
+        "image": "https://i.pinimg.com/1200x/47/f9/e1/47f9e1817dff1fcd5e8756b6771fa192.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Caffè Latte",
+        "category": "coffee",
+        "price": 280,
+        "description": "Smooth espresso with creamy steamed milk.",
+        "image": "https://i.pinimg.com/736x/9c/e3/17/9ce317a509914a9eaa9515aadcd2136c.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Mocha",
+        "category": "coffee",
+        "price": 300,
+        "description": "Chocolate flavored coffee topped with foam.",
+        "image": "https://i.pinimg.com/736x/0d/0e/bb/0d0ebb44f780e036faf40de121fbba57.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Americano",
+        "category": "coffee",
+        "price": 220,
+        "description": "Espresso mixed with hot water.",
+        "image": "https://i.pinimg.com/736x/f4/18/32/f41832c748b12857ebf05a71eed68843.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Club Sandwich",
+        "category": "food",
+        "price": 420,
+        "description": "Grilled chicken sandwich with fries.",
+        "image": "https://i.pinimg.com/1200x/b6/bc/eb/b6bceb0dc50cb3247b9c632bfc1dcd3c.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Chicken Burger",
+        "category": "food",
+        "price": 480,
+        "description": "Juicy chicken burger served with fries.",
+        "image": "https://i.pinimg.com/736x/a3/8f/a1/a38fa19e0ed1590f827decbe5cde71c4.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Margherita Pizza",
+        "category": "food",
+        "price": 750,
+        "description": "Classic pizza with cheese and tomato.",
+        "image": "https://i.pinimg.com/1200x/57/e7/a1/57e7a19334571946391a7430fcb86202.jpg"
+    },
+    {
+        "id": 9,
+        "name": "White Sauce Pasta",
+        "category": "food",
+        "price": 580,
+        "description": "Creamy pasta with herbs and cheese.",
+        "image": "https://i.pinimg.com/1200x/17/6d/11/176d11a66fb0c4943dda87f9a906a29d.jpg"
+    },
+    {
+        "id": 10,
+        "name": "French Fries",
+        "category": "food",
+        "price": 220,
+        "description": "Crispy golden potato fries.",
+        "image": "https://i.pinimg.com/736x/63/ca/c4/63cac4a1c2ba62a7db43c4cfc85ecbbb.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Chocolate Cake",
+        "category": "dessert",
+        "price": 280,
+        "description": "Rich chocolate layered cake.",
+        "image": "https://i.pinimg.com/736x/b6/ee/85/b6ee8505bba9b43853b4d55fb8816244.jpg"
+    },
+    {
+        "id": 12,
+        "name": "Blueberry Cheesecake",
+        "category": "dessert",
+        "price": 350,
+        "description": "Creamy cheesecake with blueberry topping.",
+        "image": "https://i.pinimg.com/736x/38/20/73/3820731e4e49d5633ba738d15140cf4f.jpg"
+    },
+    {
+        "id": 13,
+        "name": "Brownie",
+        "category": "dessert",
+        "price": 200,
+        "description": "Warm chocolate brownie served fresh.",
+        "image": "https://i.pinimg.com/736x/18/39/b5/1839b51798c581c9219f3d7ccd62cbda.jpg"
+    },
+    {
+        "id": 14,
+        "name": "Ice Cream Sundae",
+        "category": "dessert",
+        "price": 250,
+        "description": "Vanilla ice cream with chocolate syrup.",
+        "image": "https://i.pinimg.com/736x/01/55/9a/01559a40b817d09b173c897f990f6f90.jpg"
+    },
+    {
+        "id": 15,
+        "name": "Croissant",
+        "category": "dessert",
+        "price": 180,
+        "description": "Fresh buttery French croissant.",
+        "image": "https://i.pinimg.com/1200x/cf/9b/af/cf9bafa8f904bb4c2aacf06cebf46331.jpg"
+    },
+    {
+        "id": 16,
+        "name": "Fresh Lemonade",
+        "category": "drink",
+        "price": 180,
+        "description": "Refreshing homemade lemonade.",
+        "image": "https://i.pinimg.com/1200x/27/81/5b/27815bdd1ebf5c78378f48d3b2ba3bde.jpg"
+    },
+    {
+        "id": 17,
+        "name": "Mango Smoothie",
+        "category": "drink",
+        "price": 280,
+        "description": "Fresh mango blended with milk.",
+        "image": "https://i.pinimg.com/1200x/4e/c5/ba/4ec5bae6762b72e26bfa1d295aca8379.jpg"
+    },
+    {
+        "id": 18,
+        "name": "Strawberry Milkshake",
+        "category": "drink",
+        "price": 320,
+        "description": "Creamy strawberry milkshake.",
+        "image": "https://i.pinimg.com/736x/62/b3/e7/62b3e76316c08f40dea26c02f0912f3a.jpg"
+    },
+    {
+        "id": 19,
+        "name": "Green Tea",
+        "category": "drink",
+        "price": 150,
+        "description": "Healthy hot green tea.",
+        "image": "https://i.pinimg.com/1200x/2e/64/76/2e6476db8ea60314f4c8b78fc1436189.jpg"
+    },
+    {
+        "id": 20,
+        "name": "Hot Chocolate",
+        "category": "drink",
+        "price": 260,
+        "description": "Rich creamy hot chocolate.",
+        "image": "https://i.pinimg.com/736x/08/08/b0/0808b010aa962fa6693284d5633a9501.jpg"
+    }
+]

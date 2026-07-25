@@ -1,0 +1,118 @@
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+}
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.input-group label{
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:var(--primary-dark);
+
+}
+
+.input-group input,
+.input-group textarea,
+.input-group select{
+
+    width:100%;
+
+    padding:14px 16px;
+
+    border:1px solid #d8d8d8;
+
+    border-radius:var(--radius);
+
+    background:var(--white);
+
+    transition:var(--transition);
+
+}
+
+.input-group textarea{
+
+    resize:vertical;
+
+    min-height:140px;
+
+}
+
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 4px rgba(111,78,55,.12);
+
+}
+
+.checkbox-group{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.checkbox-group input{
+
+    width:18px;
+
+    height:18px;
+
+    accent-color:var(--primary);
+
+}
+
+.register-form,
+.contact-form,
+.reservation-form{
+
+    background:var(--white);
+
+    padding:40px;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+}
+
+.login-text{
+
+    text-align:center;
+
+}
+
+.login-text a{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
+
+.login-text a:hover{
+
+    text-decoration:underline;
+
+}
